@@ -1,5 +1,7 @@
 # ETL Processes Training (HSE Master's Programme)
 
+[![gitcgr](https://gitcgr.com/badge/luky048-ship-it/ETL_processes_training.svg)](https://gitcgr.com/luky048-ship-it/ETL_processes_training)
+
 Этот репозиторий содержит комплекс выполненных работ по автоматизации сбора, трансформации и загрузки данных (ETL). Проект реализован в рамках магистерской программы Инженерия данных и охватывает сценарии работы с API, XML-файлами, а также IoT-данными.
 
 ## Технологический стек
