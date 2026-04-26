@@ -1,0 +1,148 @@
+name,address,experience,skills,sal_from,sal_to
+Data Scientist (NLP),Москва,От 3 до 6 лет,"Python, NLP, Artificial intelligence, Искусственный интеллект, Machine Learning, Машинное обучение, Обработка естественного языка, Data science, Language Processing, Natural, ООП",200000,400000
+Специалист по работе с нейронными сетями\Promt инженер,Москва,От 1 года до 3 лет,"Большой интерес к инновациям в области медиа и технологий, Знание рынка существующих нейронных сетей и вариантов их применения, Проактивная позиция в вопросе применения нейронных сетей для задач производственной компании, Желание исследовать и креативить, Системное мышление, внимательность, нацеленность на результат, умение работать в команде, ответственность, Высшее образование, Аналитический склад",280000,330000
+ML engineer,Москва,От 1 года до 3 лет,"Уверенное владение Python;   Уверенное владение PyTorch;   Знание библиотек для машинного обучения (Scikit-learn, Pandas, Matplotlib, Numpy, Scipy);   Опыт работы с нейросетями в CV от 2-х лет;   Знание алгоритмов ML, основных архитектур моделей CV, и понимание критериев оценки их работы;   Умение делать рисерч, читать статьи на arxiv и воплощать их идеи в рабочий код;   Понимание того, как выстроить pipeline от сырых неразмеченных данных до готовой модели;   Будет плюсом:   Опыт работы над задачами в области медицины;   Опыт работы с медицинскими изображениями;   Понимание и опыт работы с DICOM и Nifti;   Опыт настройки пайплайнов разметки данных;   Успешный опыт участия в соревнованиях типа Kaggle;   Широкое и глубокое понимание как вообще работает ML, практический опыт в разных областях - CV, NLP, Tabular, RL.",200000,250000
+Senior Machine Learning Engineer,Москва,От 3 до 6 лет,"Machine Learning, Python, numpy, pandas, matplotlib, seaborn, Обучение нейронных сетей, TensorFlow, CNTK, Keras, PyTorch, Caffe, Nvidia TLT, Linux",350000,570000
+Computer vision инженер,Москва,От 3 до 6 лет,"Опыт в компьютерном зрении от 3 лет, Уверенные знания машинного обучения и особенно deep learning, Python и его dl-стэк - pytorch, tensorflow (huggingface - плюс), Знать состояние генеративных моделей в CV и опыт работы с диффузионными моделями.",200000,300000
+Data Scientist,Москва,От 3 до 6 лет,"Python, SQL, Обучение и развитие, Машинное обучение, Data Science",270000,300000
+Computer Vision Engineer 2/2 (удаленно),Московская область,От 1 года до 3 лет,"Pytorch, TensorFlow, Python",200000,250000
+Стажер ML-инженер,Москва,Нет опыта,"Знание основ SQL, Базовое знание Python, Знание основных алгоритмов машинного обучения и ключевых метрик (бинарная классификация/линейная регрессия)",280000,300000
+ML специалист,Москва,От 3 до 6 лет,"Pytorch, TensorFlow, OpenVino, OpenCV, Pandas, NumPy, scipy, GPU, S3, LLM",200000,200000
+ML-разработчик/Data Scientist,Санкт-Петербург,От 1 года до 3 лет,"Python, Linux, NLP, ML, TensorFlow, PyTorch",300000,350000
+Data Scientist,Екатеринбург,От 1 года до 3 лет,"Уверенное владение Python;   Знание SQL/NoSQL-запросов;   Знание методов и технологий Machine Learning, Data Mining;   Технический английский.   Будет плюсом:   Опыт работы с инструментами полного цикла работы ML моделей;   Опыт работы с большими данными и системами распределенных вычислений mapreduce Hadoop/Spark;   Работа с задачами обработки естественного языка;   Работа с Docker.",200000,250000
+Data Engineer,Москва,От 1 года до 3 лет,"Python, SQL, ClickHouse, Airflow",200000,220000
+Machine learning engineer,Москва,От 3 до 6 лет,Хорошие навыки разработки на Python,270000,350000
+Data Scientist,Москва,От 1 года до 3 лет,"Python, SQL, PostgreSQL, Анализ данных, ORACLE, Git",270000,300000
+Data Scientist,Москва,От 1 года до 3 лет,"DL фреймворки, NLP",210000,240000
+Data Scientist,Москва,От 1 года до 3 лет,"ML, Python, Machine Learning",300000,320000
+Стажёр - Data Scientist,Москва,Нет опыта,"Обучение и развитие, Аналитика, Системное мышление, Аналитическое мышление, Внутренние коммуникации, Python, Математическая статистика, MS SQL, Data Analysis, Базы данных, Git, Bash, NLP, ML, Machine Learning, Машинное обучение",200000,250000
+Data Scientist,Казань,От 1 года до 3 лет,"Python, ClickHouse, SQL, Airflow",200000,250000
+Эксперт по моделированию и анализу данных / Data Scientist,Москва,От 1 года до 3 лет,"SQL, Git, Python, Анализ данных, Моделирование",300000,310000
+Prompt Engineer в Startup-студию (Remote),Московская область,От 1 года до 3 лет,"Python, ML, ML/DS, NLP, OCR, Data Science, LLM, Prompt Engineering, AWS, ML Ops",200000,400000
+Data Scientist,Московская область,От 1 года до 3 лет,"Python, Big Data, Machine Learning, NLP, Data Science, ML, SQL, Pandas",200000,250000
+Data Scientist Управления модельных рисков и валидации,Санкт-Петербург,От 1 года до 3 лет,"Математическое моделирование, Анализ данных, Статистический анализ, Валидация моделей, Модельный риск, SQL",270000,320000
+"ML разработчик, B2B",Московская область,От 3 до 6 лет,"Python, Pyspark, Финансы, IT",300000,320000
+Data Science,Москва,От 1 года до 3 лет,"SQL, Аналитика, Сбор и анализ информации, Аналитическое мышление, Системный анализ, Анализ данных, SPL, Визуализация, Работа с базами данных, Подготовка презентаций, Работа с большим объемом информации, Базы данных, Страхование",270000,340000
+Data Scientist,Новосибирск,От 1 года до 3 лет,"Python, Pandas, SQL",270000,300000
+Data Scientist (LLM),Екатеринбург,От 1 года до 3 лет,"NLP, Python, ML, PyTorch, REST, LLM",200000,300000
+Аналитик-разработчик,Москва,От 3 до 6 лет,"Python, LLM, Speech",270000,300000
+Data Engineer (ETL),Москва,От 1 года до 3 лет,"ETL, MS SQL Server, ORACLE, ApacheAirflow",280000,330000
+ML-разработчик,Екатеринбург,От 3 до 6 лет,"Python, Machine Learning, RecSys, C++, ML, Data Science",300000,330000
+Data Scientist middle/senior,Москва,От 3 до 6 лет,"Python, Hadoop, Big Data, Machine Learning",210000,260000
+Data Engineer,Екатеринбург,От 3 до 6 лет,"MS SQL, PostgreSQL, Java, Базы данных, Hadoop, MySQL, REST, SCALA, API, REST API, SOAP, Python, HDFS, S3, Spark, Airflow, dbt, Data Lakehouse",240000,280000
+Data Scientist,Томск,От 3 до 6 лет,"Spark, Hive, MLFlow, ML, AirFlow, MLOps, Forecasting",300000,370000
+Data scientist (Персонализация),Москва,От 1 года до 3 лет,"Python, Spark, Oracle, Airflow, Superset, Docker",280000,290000
+"Middle Data Scientist (рекомендательные системы, классификация)",Казань,От 1 года до 3 лет,"Python, SQL, Pandas, sklearn, PyTorch, PySpark",270000,370000
+Аналитик данных,Москва,От 3 до 6 лет,"Python, SQL, Математическая статистика, Big Data, ML",270000,320000
+Senior Data scientist,Москва,От 1 года до 3 лет,"Python, PySpark, ML, NLP, A/B тестирование",210000,240000
+Data Engineer,Новосибирск,От 3 до 6 лет,"SQL, Python, ETL, ELT, СУБД, Airflow, dbt, ClickHouse, GreenPlum, Spark, Kafka, Kubernetes",300000,370000
+Senior Data Scientist,Санкт-Петербург,От 3 до 6 лет,"SQL, Python, Pandas, ML, machine learning, обучение модели, машинное обучение, NLP, CV, Computer Vision, нейронная сеть",300000,350000
+Data Scientist,Нижний Новгород,От 1 года до 3 лет,"Python, SQL, Pandas, Git, OCR, CV",280000,330000
+Data Engineer,Томск,От 3 до 6 лет,"MS SQL, PostgreSQL, Java, Базы данных, Hadoop, MySQL, REST, SCALA, API, REST API, SOAP, Python, HDFS, S3, Spark, Airflow, dbt, Data Lakehouse",240000,280000
+Data-scientist,Москва,Более 6 лет,"ensorflow, pytorch, CUDA, SQL",210000,240000
+Data Scientist (Моделирование рисков корпоративного кредитования),Москва,От 1 года до 3 лет,"Python, SQL",270000,370000
+Data Scientist / ML engineer,Екатеринбург,От 1 года до 3 лет,"Python, NLP, machine learning, Linux, Docker, Data science, Deep learning, MLFlow, Извлечение сущностей, Поисковые алгоритмы, Git",210000,240000
+Senior Data Science,Москва,От 3 до 6 лет,Уметь выкладывать свой код в кластер кубернетес Python - хороший уровень кода Docker - уметь заворачивать решения в контейнер Pytorch - для нейронных сетей FastAPI - для создания REST сервисов по взаимодействию с моделью OpenCV Linux Ubuntu Triton inference server + onnx для инференса,200000,300000
+Дата-инженер (Motion Prediction),Москва,От 3 до 6 лет,"Python, Spark, Dagster, S3, Kafka, Kubernetes",280000,310000
+ML engineer,Санкт-Петербург,От 1 года до 3 лет,"Python, SQL, ML, Science, RecSys, PostgreSQL, Анализ данных, Machine Learning, Data Science",210000,280000
+Data Scientist (middle),Московская область,От 1 года до 3 лет,"Python, SQL, API",200000,230000
+ML Engineer (Рекомендательные системы),Новосибирск,От 3 до 6 лет,"RecSys, рекомендательная система, ml, Python",300000,330000
+Data Scientist (middle),Сочи,От 1 года до 3 лет,"Python, SQL, API",300000,370000
+Data Scientist,Казань,От 3 до 6 лет,"Опыт Python разработчика (pytorch, opencv), знание ООП, git, numpy, pandas, sklearn",300000,330000
+Data Engineer,Тюмень,От 3 до 6 лет,"Python, SQL, Apache Airflow, СlickHouse",250000,400000
+Machine Learning Engineer (удаленно),Санкт-Петербург,От 3 до 6 лет,"Pytorch, Tensorflow",280000,290000
+Аналитик данных,Владивосток,От 1 года до 3 лет,"Анализ данных, Умение работать в коллективе, Python, SQL, MS Excel, Linux",300000,320000
+Data Science,Москва,От 1 года до 3 лет,"NCL, NPV, RBP, Python, SQL",270000,300000
+Эксперт Группа аналитики и моделирования (Data scientist),Москва,От 1 года до 3 лет,"Python, Математическое моделирование, Математическая статистика, SQL, Machine Learning, Машинное обучение, Data Mining",200000,230000
+Data Scientist в команду аукциона,Москва,От 3 до 6 лет,"Python, Big Data, Математическая статистика, Математический анализ, Аналитические исследования, Математическое моделирование, Machine Learning",210000,310000
+Архитектор данных,Москва,От 3 до 6 лет,"Базы данных, Моделирование бизнес процессов, Моделирование процессов, Системное мышление, Проектная деятельность, SQL запросы, Cистемы управления базами данных, Внимательность к деталям, способность работать с большими массивами информации, модели данных",280000,330000
+Middle Python Developer,Москва,От 1 года до 3 лет,Уверенное владение R или Python (pandas/numpy/sklearn),300000,320000
+Data Scientist,Москва,От 3 до 6 лет,"Уверенное владение Python. Опыт работы с библиотеками и фреймворками Data Science, такими как pandas, sklearn, scipy, matplotlib, catboost и др. Знание основ статистического анализа и его применение. Опыт проведения A/B тестирования. Понимание классических методов и алгоритмов машинного обучения, с опытом их применения на практике. Базовые навыки SQL запросов. Опыт работы с Git и Docker.  Будет плюсом:  Опыт работы с MLflow / KubeFlow / ClearML. Знание GitLab CI/CD. Опыт работы с Airflow / Argo",280000,330000
+Computer Vision Engineer,Московская область,От 3 до 6 лет,"Владение Python; Отличное знание PyTorch;  Опыт в решении задач object detection/ocr;   Знание любого фреймворка (Fast api, Flask , Django , Black sheep и т.п)",270000,290000
+Data Engineer,Екатеринбург,От 1 года до 3 лет,"Spark, Big Data, Hadoop, Базы данных, Python",300000,350000
+ML Инженер,Санкт-Петербург,От 3 до 6 лет,"высокий уровень знания Python; умение декомпозировать задачу в переиспользуемые и тестируемые библиотеки и компоненты; хорошая теоретическая подготовка в областях математики, алгоритмов и структур данных, прикладной статистики; практические знания Git, Bash, Docker; знание SQL",300000,370000
+Data Scientist,Нижний Новгород,От 1 года до 3 лет,"Kaldi, PyTorch, TensorFlow, librosa, ffmpeg, soxi",200000,250000
+Machine Learning Engineer,Москва,От 3 до 6 лет,"Python, Machine Learning, Linux",200000,220000
+Team-Lead Data Science,Москва,От 3 до 6 лет,"Python, Docker, Kubernetes, RESTAPI",300000,350000
+Эксперт направления анализа данных и моделирования,Москва,От 1 года до 3 лет,"SQL, Python, Математическая статистика, Анализ данных",270000,370000
+Старший аналитик по валидации моделей рыночного риска,Москва,От 1 года до 3 лет,"Python, SAS, SQL",210000,280000
+"Инженер ML-группы, NLP, Ozon Fintech",Тюмень,От 3 до 6 лет,"Python, ML, NLP",200000,220000
+Data инженер,Санкт-Петербург,От 1 года до 3 лет,"Big Data, ETL, MS SQL, Базы данных, Анализ данных",280000,380000
+Data Scientist,Москва,От 3 до 6 лет,"pandas, TensorFlow, PyTorch, Scikit-learn",210000,280000
+Data Engineer,Москва,От 1 года до 3 лет,"Scala / Python Hadoop (hdfs, hive) Apache Spark Airflow",300000,310000
+ML инженер / Data scientist,Москва,От 1 года до 3 лет,"Python, PyTorch, TensorFlow",210000,220000
+Machine Learning Engineer (CV),Санкт-Петербург,От 3 до 6 лет,"Cross-validation, Machine Learning, Python, Docker, K8S",280000,310000
+Middle Data Engineer,Московская область,От 3 до 6 лет,"Python, SQL, Hadoop, Spark, Airflow",250000,300000
+Data Scientist (middle),Казань,От 1 года до 3 лет,"Python, SQL, API",270000,370000
+Старший Data Scientist в команду поискового ранжирования,Томск,От 1 года до 3 лет,"Python, Big Data, Machine Learning, ML",200000,270000
+Senior Data Scientist,Москва,От 1 года до 3 лет,"SQL, MS SQL, Big Data, Python, Spark, Hadoop, Machine Learning, Математическая статистика, Аналитические исследования, Работа с базами данных, Статистический анализ, Аналитическое мышление, Математический анализ",300000,350000
+"Data Scientist, Ранжирование поиска",Москва,От 3 до 6 лет,"Python, data science, Разработка поисковых технологий, IT",270000,290000
+Data Scientist (математическое моделирование),Нижний Новгород,От 3 до 6 лет,"PD, LGD, Математическое моделирование, Python",210000,260000
+Data Scientist (CV+NLP),Сочи,От 3 до 6 лет,"Python, PyTorch, Hadoop, Computer Vision, NLP",200000,250000
+Senior Data Scientist,Екатеринбург,От 3 до 6 лет,"Python, SQL, Spark, Базы данных, PHP, ClickHouse, Elastic Search, MySQL, SCALA, TypeScript",330000,450000
+ML&Optimization engineer,Москва,От 3 до 6 лет,ML и DL (Python),300000,350000
+Middle Computer Vision Engineer,Москва,От 1 года до 3 лет,"NumPy, Pandas, OpenCV, Sklearn, Matplotlib, CI/CD",300000,310000
+Data Engineer (Perception),Москва,От 3 до 6 лет,"Python, Spark, Dagster, S3, Kafka, Kubernetes",280000,290000
+Data scientist TTS (Text To Speech),Москва,От 3 до 6 лет,"TTS, Text to speach, NumPy, Matplotlib, pandas, PyTorch, Transformers",200000,300000
+Специалист в группу технического сопровождения,Москва,От 1 года до 3 лет,"MS SQL, PostgreSQL, API, Базы данных, Техническая поддержка",300000,350000
+NLP разработчик,Нижний Новгород,От 3 до 6 лет,"NLP, Python, Machine Learning, Deep Learning, Numpy, Алгоритмы, Машинное обучение, ML, Git",270000,290000
+Data Engineer,Московская область,От 3 до 6 лет,"PostgreSQL, ETL, DWH, ClickHouse",300000,330000
+Data Engineer (middle),Москва,От 1 года до 3 лет,"Python, SQL",210000,240000
+Data Engineer,Москва,От 1 года до 3 лет,"Python, Java, Scala, SQL",280000,330000
+"Computer Vision (CV, Python, C++) инженер",Москва,От 1 года до 3 лет,"Python, OpenCV",200000,250000
+Senior Data Engineer,Новосибирск,От 3 до 6 лет,"Python, Docker, Pandas, Kafka, Kubernetes, Luigi, Clickhouse",250000,260000
+ML Engineer,Московская область,От 3 до 6 лет,"Python, SQL, Spark",270000,340000
+Разработчик ETL,Москва,От 3 до 6 лет,"SAP BusinessObject, SAP DataIntegrator, MS SQL, Oracle",200000,230000
+ML Engineer RecSyS,Санкт-Петербург,От 3 до 6 лет,"Python, SQL",300000,350000
+Machine Learning / Computer Vision Engineer,Москва,От 3 до 6 лет,"Python, PyTorch, Machine Learning, Deep Learning, OpenCV, Алгоритмы, Resnet, Mobilenet, U-net, Yolo, Deeplab, Computer Vision, Английский язык, GitLab CI",210000,260000
+Computer Vision Engineer C/C++,Московская область,От 1 года до 3 лет,"OpenCV, PyTorch, Gstreamer, Nvidia Triton Server (TRT), OpenVINO, С++",210000,230000
+Senior/Lead Data Scientist,Москва,От 3 до 6 лет,"Python, classic ML, Data Science, SQL, Airflow, MLflow, Deep Learning",270000,300000
+Machine Learning / Machine Learning Ops Engineer,Московская область,От 1 года до 3 лет,"Опыт работы с DVC, MLFlow, Airflow, Docker; Уверенное знание PostgreSQL, Redis, Kafka, ClickHouse; Опыт разработки REST-сервисов (FastApi (Flask, Django) + aiohttp); Умение работать с git",270000,320000
+TeamLead Data Scientist,Санкт-Петербург,От 3 до 6 лет,"Python, SQL, PySpark, Pandas, PyTorch, RecBole, Scikit-learn, MLFlow, AirFlow, Prefect, Luigi",280000,310000
+Lead Data Engineer,Москва,От 3 до 6 лет,"Greenplum (Arenadata DB), PostgreSQL, Clickhouse",300000,320000
+Data Scientist,Москва,От 3 до 6 лет,"Python, SQL, MS SQL, ORACLE, PostgreSQL, Git, ETL, Hadoop, Airflow, Spark",200000,250000
+Teamlead Data Science,Москва,От 3 до 6 лет,"Python, Big Data, Kubernetes, FastAPI, Pytorch, Triton inference server, OpenCV, Docker, Умение принимать решения, Организаторские навыки, Управление командой, Работа с большим объемом информации",280000,290000
+Senior Data scientist,Москва,От 3 до 6 лет,"Python ML stack, Python NLP stack, JupyterLab",270000,370000
+Data Scienti​​​​​​​st,Москва,От 3 до 6 лет,"Python, jupyter, pycharm, sql, pyspark, sparkML, git, jira, confluence",210000,260000
+Data Analyst в команду DS,Московская область,От 1 года до 3 лет,"SQL, Data Analysis",270000,290000
+Data Scientist (Scoring),Москва,От 3 до 6 лет,"Опыт построения моделей с помощью классического ML-стека; Любовь к Python, ООП и структурам данных; Навыки работы с (py)Spark, Уверенные знания SQL, теории вероятности и статистики; Кейсы с применением собственных методик в анализе данных и построении моделей на табличных данных; Хорошие отношения с Git, Jira, Confluence",300000,310000
+Data Scientist (NLP AI),Московская область,От 3 до 6 лет,"NLP, Llama, LoRA",200000,210000
+"ML Data Scientist (Middle, Senior)",Москва,От 3 до 6 лет,"Python, Machine Learning, Bokeh, Plotly, SQL",270000,320000
+Data scientist,Москва,От 3 до 6 лет,"SQL, ML",270000,340000
+Senior Data инженер в команду Data Финансовой платформы,Москва,От 3 до 6 лет,"Python, Scala",280000,300000
+Lead Data Engineer,Москва,От 3 до 6 лет,"Python, PL/pgSQL и SQL",200000,210000
+ML Engineer,Москва,От 3 до 6 лет,"Python, Docker, SCALA, Hadoop, Big Data, Spark, Machine Learning",300000,350000
+Системный архитектор (Data Warehouse),Новосибирск,От 3 до 6 лет,"PostgreSQL, MS SQL Server, DWH, Power BI, Базы данных, ETL",300000,330000
+Data Engineer AI (удаленно),Московская область,От 3 до 6 лет,"Python, DWH, PostgresSQL, CRM, ERP, SQL, ETL, PowerBI, PostgreSQL, Power BI, ML",220000,340000
+Computer Vision engineer (Team lead),Москва,От 3 до 6 лет,"Python, Linux, OpenCV, PyTorch, Computer Vision",280000,330000
+Data Scientist,Москва,От 3 до 6 лет,"Scikit-learn, TensorFlow, XGBoost, CatBoost",300000,370000
+TeamLead DS,Москва,Более 6 лет,"Python, PySpark, Pandas, PyTorch, RecBole, Scikit-learn, MLFlow",200000,230000
+Data engineer/BI-аналитик,Тюмень,От 3 до 6 лет,"SQL, PostgreSQL, СУБД, Java, Power BI",270000,370000
+Data инженер,Московская область,От 3 до 6 лет,"Clickhouse, АirFlow, Postgres, Grafana, Prometheus",270000,370000
+Эксперт по разработке моделей (модели PD/LGD/EAD),Новосибирск,От 1 года до 3 лет,"SQL, Python, ML",210000,230000
+Middle \ Senior Data Scientist в команду моделирования розничного бизнеса,Казань,От 1 года до 3 лет,"Python, SQL, Математическое моделирование, Математический анализ, R",270000,300000
+Team Lead Data Scientist (RecSys),Казань,От 3 до 6 лет,"Machine learning, Data science, RecSys",270000,300000
+Руководитель группы машинного обучения,Москва,От 3 до 6 лет,"Python, Управление командой",300000,370000
+Стажер - разработчик скоринговых карт,Санкт-Петербург,Нет опыта,"SQL, Python, Базы данных, Скоринговая карта, База данных: Oracle, Sas",300000,370000
+Data Scientist,Москва,От 3 до 6 лет,"Python, SQL",210000,310000
+Администратор данных,Казань,От 1 года до 3 лет,"SQL, IBM InfoSphere Guardium",210000,280000
+Senior Data Scientist (NLP) в автоматизацию коммуникаций,Московская область,От 3 до 6 лет,"Scikit-learn, HuggingFace, PyTorch",280000,330000
+Senior MLE/DS в команду рекомендаций,Москва,От 3 до 6 лет,"ML (GBDT, LR), Kotlin",300000,500000
+Team Lead ML Campaining,Санкт-Петербург,От 3 до 6 лет,"Python, ML, Spark, Machine Learning",200000,250000
+NLP engineer,Сочи,От 3 до 6 лет,"Python, PostgreSQL, nlp, MATLAB, Анализ данных, PyTorch, Data Science, NLP",200000,270000
+Middle NLP Data Scientist (LLM),Москва,От 3 до 6 лет,"Аналитическое мышление, Аналитические исследования, Математическое моделирование, Data Analysis, Machine Learning, Big Data, Прогнозирование, ML, MongoDB, NoSQL, ETL, MATLAB, NLP, LLM-driven, LoRa, RAG, PyTorch",200000,210000
+Team Lead ML Engineer,Санкт-Петербург,От 3 до 6 лет,"ML, Data Science",270000,280000
+Ведущий Data Engineer / Lead (Java),Санкт-Петербург,Более 6 лет,"Java/Scala, Golang, Python",300000,330000
+Senior NLP Engineer,Москва,От 3 до 6 лет,"Transformers, GPT, LLMs, BERT, T5, чат-боты, fairseq",270000,340000
+Руководитель по развитию цифрового клиентского опыта,Санкт-Петербург,От 3 до 6 лет,"Управление командой, Цифровые каналы, Цифровые продажи, Аналитика данных, Структура и презентация цифр, Командообразование, Бизнес-анализ, Стратегическое мышление, Управление интернет-проектами",210000,260000
+NLP engineer,Москва,От 3 до 6 лет,"Python, PostgreSQL, nlp, MATLAB, Анализ данных, PyTorch, Data Science, NLP",210000,260000
+Senior Data science expert в Центр технологий ИИ,Новосибирск,От 3 до 6 лет,"Python, SQL, алгоритмы ML, Pandas, Sklearn, Numpy, Математическая статистика, машинное обучение",300000,400000
+Middle NLP Data Scientist (LLM),Москва,От 3 до 6 лет,"Аналитическое мышление, Аналитические исследования, Математическое моделирование, Data Analysis, Machine Learning, Big Data, Прогнозирование, ML, MongoDB, NoSQL, ETL, MATLAB, NLP, LLM-driven, LoRa, RAG, PyTorch",280000,310000
+Machine Learning Lead engineer,Москва,От 3 до 6 лет,"Machine Learning, ML, C#",270000,280000
+Senior Data Scientist,Санкт-Петербург,От 3 до 6 лет,"Python, SQL, PySpark, Pandas, PyTorch, RecBole, Scikit-learn, MLFlow, AirFlow, Prefect, Luigi",210000,220000
+Middle/Senior Data Scientist в команду NLP,Московская область,От 3 до 6 лет,"NLP, Python, PyTorch, Data Science, Numpy, Sklearn",210000,260000
+Senior Data Scientist (NLP),Московская область,От 3 до 6 лет,"Python, PyTorch, Clickhouse, Docker, K8S, huggingface",270000,320000
+Руководитель направления Data Science,Москва,От 3 до 6 лет,"Python, SQL",280000,350000
+Data Scientist Teamlead NLP,Москва,От 3 до 6 лет,"SQL, Python, PyTorch, Docker, Hadoop, DVC, git",200000,270000
+Senior Data Scientist,Томск,Более 6 лет,"SQL, Анализ данных, A/B тесты, LTV prediction, RecSys, Ulift modeling, Churn prediction",200000,210000
+"\"Автор дисциплины \"\"Задачи NLP в машинном обучении\"\"\"",Нижний Новгород,От 3 до 6 лет,"NLP, ML, Data Science, Обучение и развитие, Написание текстов",270000,320000

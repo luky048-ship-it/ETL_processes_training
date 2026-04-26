@@ -102,9 +102,10 @@ services:
       JUPYTER_ENABLE_LAB: 'true'
     volumes:
       - ./jupyter/notebooks:/work
+      - ./airflow/dags:/data
     command: >
       bash -c "
-      pip install --no-cache-dir psycopg2-binary pandas sqlalchemy jupyter lab &
+      pip install --no-cache-dir psycopg2-binary pandas sqlalchemy jupyter lab &&
       jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root --NotebookApp.token='' --NotebookApp.password=''
       "
     restart: unless-stopped
