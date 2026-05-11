@@ -15,3 +15,4 @@ docker-context-files/
 *.tfstate.backup
 .terraform.lock.hcl
 *.roo
+bfg-1.14.0.jar
