@@ -10,6 +10,8 @@ airflow/logs/
 airflow/dags/*.csv
 docker-context-files/
 .env
-.terraform/
+**/.terraform/*
 *.tfstate
 *.tfstate.backup
+.terraform.lock.hcl
+*.roo
